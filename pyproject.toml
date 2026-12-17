@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lunatwin"
+version = "0.1.0"
+description = "Lunar wireless digital twin: LOLA terrain, Sionna RT, channel replay"
+requires-python = ">=3.10"
+dependencies = ["numpy"]
+
+[project.optional-dependencies]
+dev = ["pytest"]
+rt = ["sionna-rt"]
+
+[tool.setuptools]
+packages = ["lunatwin"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
